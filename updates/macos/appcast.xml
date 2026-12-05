@@ -3,6 +3,22 @@
   <channel>
     <title>CSAH Media Downloader updates</title>
     <item>
+      <title>CSAH Media Downloader 2.10.0</title>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:shortVersionString>2.10.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <pubDate>Sat, 05 Dec 2026 00:00:19 GMT</pubDate>
+      <description>CSAH Media Downloader 2.10.0（build 73）
+
+- 新功能：在官網貼上連結，用 App 開啟。在官網的「貼上連結，用 App 開啟」頁面（https://catstayathome.com/zh-tw/downloader/open/）貼上 YouTube、Instagram 等支援平台的連結，按「用 App 開啟」，瀏覽器詢問後 App 會跳到前面，並把連結放進連結欄。
+- App 只放入連結，不會自動分析或下載；按「分析」後照常處理，Free 與 Pro 的限制不變。
+- 連結只在你的瀏覽器裡交給 App，不會出現在網頁的網址裡，也不會傳到任何伺服器。
+
+支援Apple Silicon及macOS 13或更新版本。2.8.0及更早版本首次仍需手動安裝含更新器的版本。</description>
+      <enclosure url="https://github.com/catstayathome-collab/CSAH-Media-Downloader/releases/download/macos-v2.10.0/CSAH-Media-Downloader-2.10.0-build-73-macOS-arm64.zip" sparkle:edSignature="1USePfkWXS8tE3ZnLmJbLNWt0YCVFkbxs3ffWMedt2OF4d7z65tdBM76va0GrN8uZg06dKX0fKpajSd37YedAg==" length="51537449" type="application/octet-stream" />
+    </item>
+    <item>
       <title>CSAH Media Downloader 2.9.6</title>
       <sparkle:version>72</sparkle:version>
       <sparkle:shortVersionString>2.9.6</sparkle:shortVersionString>
@@ -152,6 +168,6 @@ App 內下載並驗證更新，左下角顯示進度。等待全部既有執行�
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: v4joHAPS/zpumHVwucO9leQ3wDDYDhzuT8dZWDzdTZ46oaHdDIFlgXbZABDCVfL3BWNBUfQsYIJy4D8EuV+EDg==
-length: 12302
+edSignature: ZmQngXuxvsqDr5nVt7rpezuYbmxLvGXMv17BXe+yXCoM4sdPL8TMVvZ617tOSlfgx8TdxxuxyC5DVj82g7veDA==
+length: 13769
 -->
